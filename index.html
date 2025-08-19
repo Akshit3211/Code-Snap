@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code-Snap Snippet Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Code-Snap</h1>
+    <textarea id="codeInput" placeholder="Paste your code here..."></textarea>
+
+    <div class="controls">
+      <button id="themeToggle">Toggle Theme</button>
+      <label>Font Size:
+      <input type="range" id="fontSize" min="12" max="32" value="16"></label>
+      <button id="downloadBtn">Download as Image</button>
+       
+
+    </div>
+
+  <select id="languageSelect">
+  <option value="javascript">JavaScript</option>
+  <option value="python">Python</option>
+  <option value="cpp">C++</option>
+  <option value="java">Java</option>
+</select>
+
+    <div id="preview">
+  <pre><code id="codeOutput" class="language-javascript"></code></pre>
+</div>
+
+
+  </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+
+  
+</body>
+</html>
+
+
+
+<!-- Prism.js for syntax highlighting -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-java.min.js"></script>
